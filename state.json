@@ -1,8 +1,8 @@
 {
-  "last_value": 10,
-  "last_checked": "2026-12-12T15:31:13.390741+00:00",
-  "alert_active": true,
-  "alert_started_at": "2026-12-12T15:31:13.390741+00:00",
+  "last_value": 8,
+  "last_checked": "2026-12-12T16:01:25.615666+00:00",
+  "alert_active": false,
+  "alert_started_at": null,
   "consecutive_fetch_failures": 0,
   "error_alert_sent": false,
   "heartbeat_sent": {
@@ -19,9 +19,9 @@
     "16:31"
   ],
   "degraded_parse_alert_sent": false,
-  "total_fetches": 12179,
+  "total_fetches": 12180,
   "failed_fetches": 79,
-  "daily_total_fetches": 35,
+  "daily_total_fetches": 36,
   "daily_failed_fetches": 0,
   "remediation_attempts": {
     "zenrows_no_premium": {
