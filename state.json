@@ -1,6 +1,6 @@
 {
   "last_value": 0,
-  "last_checked": "2026-12-18T15:31:46.381946+00:00",
+  "last_checked": "2026-12-18T15:51:17.283820+00:00",
   "alert_active": false,
   "alert_started_at": null,
   "consecutive_fetch_failures": 0,
@@ -18,9 +18,9 @@
     "10:32"
   ],
   "degraded_parse_alert_sent": false,
-  "total_fetches": 12480,
+  "total_fetches": 12481,
   "failed_fetches": 79,
-  "daily_total_fetches": 37,
+  "daily_total_fetches": 38,
   "daily_failed_fetches": 0,
   "remediation_attempts": {
     "zenrows_no_premium": {
