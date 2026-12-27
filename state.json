@@ -1,8 +1,8 @@
 {
-  "last_value": 16,
-  "last_checked": "2026-12-27T09:30:50.783278+00:00",
+  "last_value": 14,
+  "last_checked": "2026-12-27T09:31:52.211509+00:00",
   "alert_active": true,
-  "alert_started_at": "2026-12-27T09:30:50.783278+00:00",
+  "alert_started_at": "2026-12-27T09:31:52.211509+00:00",
   "consecutive_fetch_failures": 0,
   "error_alert_sent": false,
   "heartbeat_sent": {
@@ -11,11 +11,11 @@
     "19": "2026-12-26",
     "15": "2026-04-24"
   },
-  "daily_max_value": 16,
-  "daily_max_time": "10:10",
+  "daily_max_value": 14,
+  "daily_max_time": "10:01",
   "daily_max_date": "2026-12-27",
   "daily_alert_times": [
-    "10:30"
+    "10:31"
   ],
   "degraded_parse_alert_sent": false,
   "total_fetches": 12936,
